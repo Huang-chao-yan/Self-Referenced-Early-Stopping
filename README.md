@@ -1,10 +1,10 @@
-# A Principled Self-Referenced Early Stopping Approach for Deep Image Prior
+# [A Principled Self-Referenced Early Stopping Approach for Deep Image Prior](https://arxiv.org/abs/2605.25299)
 
 **NeurIPS 2026**
 
 Chaoyan Huang, Cheng-Han Huang, Ismail R. Alkhouri, and Rongrong Wang
 
-[NeurIPS / OpenReview](https://openreview.net/forum?id=aagILQC10A) · [arXiv](https://arxiv.org/abs/2605.25299) · [arXiv PDF](https://arxiv.org/pdf/2605.25299)
+[PDF](https://arxiv.org/pdf/2605.25299)
 
 Research code for our paper on early stopping for Deep Image Prior (DIP).
 
