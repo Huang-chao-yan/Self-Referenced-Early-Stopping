@@ -78,7 +78,7 @@ Before running a notebook:
 
 ### Input images
 
-The repository currently contains [Set18](Dataset/Set18), [T2](Dataset/T2), and [Urban10](Dataset/Urban10) image directories.
+The repository currently contains [Set18](Dataset/Set18), [Set14](Dataset/Set14), [T2](Dataset/T2), and [Urban10](Dataset/Urban10) image directories.
 
 | Notebook | Default input path | Included? |
 | --- | --- | --- |
