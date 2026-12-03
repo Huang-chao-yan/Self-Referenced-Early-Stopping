@@ -4,7 +4,7 @@
 
 Chaoyan Huang, Cheng-Han Huang, Ismail R. Alkhouri, and Rongrong Wang
 
-[Paper](https://arxiv.org/abs/2605.25299) · [PDF](https://arxiv.org/pdf/2605.25299)
+[NeurIPS / OpenReview](https://openreview.net/forum?id=aagILQC10A) · [arXiv](https://arxiv.org/abs/2605.25299) · [arXiv PDF](https://arxiv.org/pdf/2605.25299)
 
 Research code for our paper on early stopping for Deep Image Prior (DIP).
 
@@ -116,17 +116,15 @@ These details should be reconciled with the paper before treating the current no
 
 ## Citation
 
-If you use this work, please cite the paper:
+If you use this work, please cite the NeurIPS 2026 conference paper:
 
 ```bibtex
-@misc{huang2026principled,
-  title         = {A Principled Self-Referenced Early Stopping Approach for Deep Image Prior},
-  author        = {Chaoyan Huang and Cheng-Han Huang and Ismail R. Alkhouri and Rongrong Wang},
-  year          = {2026},
-  eprint        = {2605.25299},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  url           = {https://arxiv.org/abs/2605.25299}
+@inproceedings{huang2026principled,
+  title     = {A Principled Self-Referenced Early Stopping Approach for Deep Image Prior},
+  author    = {Chaoyan Huang and Cheng-Han Huang and Ismail R. Alkhouri and Rongrong Wang},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=aagILQC10A}
 }
 ```
 
