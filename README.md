@@ -4,7 +4,7 @@
 
 Chaoyan Huang, Cheng-Han Huang, Ismail R. Alkhouri, and Rongrong Wang
 
-[PDF](https://arxiv.org/pdf/2605.25299)
+[PDF](https://arxiv.org/pdf/2605.25299) [Poster](NeurIPS2026_DIP_ES_Poster.pdf) 
 
 Research code for our paper on early stopping for Deep Image Prior (DIP).
 
